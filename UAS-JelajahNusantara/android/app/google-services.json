@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "272382109172",
+    "project_id": "jelajah-nusantara-503d3",
+    "storage_bucket": "jelajah-nusantara-503d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272382109172:android:65b7f682584248858885a1",
+        "android_client_info": {
+          "package_name": "com.example.wisata_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpHqGt8u5BLDtzr_W15vw9wwAKcjGdm1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
